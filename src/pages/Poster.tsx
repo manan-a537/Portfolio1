@@ -41,26 +41,7 @@ const Poster = () => {
             <div className="lg:col-span-2">
               <div className="card-base p-0 overflow-hidden">
                 <div className="aspect-[3/4] bg-muted flex items-center justify-center">
-                  {/* Placeholder for poster - replace with actual image or PDF */}
-                  <div className="text-center p-8">
-                    <div className="w-16 h-16 rounded-full bg-primary/10 text-primary flex items-center justify-center mx-auto mb-4">
-                      <FileText className="h-8 w-8" />
-                    </div>
-                    <h3 className="text-lg font-semibold mb-2">Poster Preview</h3>
-                    <p className="text-muted-foreground text-sm max-w-md mx-auto mb-6">
-                      Replace this placeholder with your research poster image or PDF embed.
-                    </p>
-                    <div className="flex gap-3 justify-center">
-                      <Button variant="outline" size="sm">
-                        <Download className="mr-2 h-4 w-4" />
-                        Download PDF
-                      </Button>
-                      <Button variant="outline" size="sm">
-                        <ExternalLink className="mr-2 h-4 w-4" />
-                        View Full Size
-                      </Button>
-                    </div>
-                  </div>
+                  <img src="/Poster.jpeg" alt="Research poster" className="w-full h-full object-contain" />
                 </div>
               </div>
             </div>

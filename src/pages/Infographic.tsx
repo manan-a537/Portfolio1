@@ -192,15 +192,7 @@ const Infographic = () => {
           {/* Infographic Image Placeholder */}
           <div className="card-base p-0 overflow-hidden">
             <div className="aspect-[16/9] bg-muted flex items-center justify-center">
-              <div className="text-center p-8">
-                <div className="w-16 h-16 rounded-full bg-primary/10 text-primary flex items-center justify-center mx-auto mb-4">
-                  <BarChart3 className="h-8 w-8" />
-                </div>
-                <h3 className="text-lg font-semibold mb-2">Infographic Image</h3>
-                <p className="text-muted-foreground text-sm max-w-md mx-auto">
-                  Replace this placeholder with your custom infographic image for a more visual representation.
-                </p>
-              </div>
+              <img src="/Infographic.jpeg" alt="Infographic poster" className="w-full h-full object-cover" />
             </div>
           </div>
 
